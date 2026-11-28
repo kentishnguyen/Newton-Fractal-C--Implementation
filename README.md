@@ -9,13 +9,13 @@ This project demonstrates practical C++ fundamentals in a mathematically interes
 For each point in a rectangular region of the complex plane, the program applies Newton's method to the polynomial
 
 \[
-f(z) = z^3 - 2z + 2
+f(z) = z³ − 2z + 2
 \]
 
 using the update rule
 
 \[
-z_{n+1} = z_n - \frac{z_n^3 - 2z_n + 2}{3z_n^2 - 2}.
+zₙ₊₁ = zₙ − (zₙ³ − 2zₙ + 2) / (3zₙ² − 2).
 \]
 
 The iteration determines which root the starting point converges to. Points are assigned colors based on the root they reach and how quickly they converge, producing the characteristic Newton-fractal image.
