@@ -19,7 +19,9 @@ zₙ₊₁ = zₙ − (zₙ³ − 2zₙ + 2) / (3zₙ² − 2).
 \]
 
 The iteration determines which root the starting point converges to. Points are assigned colors based on the root they reach and how quickly they converge, producing the characteristic Newton-fractal image.
-
+<p align="center">
+<img src="images/newton1.jpg" alt="newton-fractal-1" width="500">
+</p>
 ## Highlights
 
 - Custom `Complex` type with overloaded `+`, `-`, `*`, `/`, and magnitude operations.
