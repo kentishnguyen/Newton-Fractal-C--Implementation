@@ -22,6 +22,7 @@ The iteration determines which root the starting point converges to. Points are 
 <p align="center">
 <img src="images/newton1.jpg" alt="newton-fractal-1" width="500">
 </p>
+
 ## Highlights
 
 - Custom `Complex` type with overloaded `+`, `-`, `*`, `/`, and magnitude operations.
